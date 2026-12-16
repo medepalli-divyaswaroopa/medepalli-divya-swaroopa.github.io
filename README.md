@@ -1,2 +1,2 @@
-# medepalli-divya-swaroopa.github.io
+# medepalli-divyaswaroopa.github.io
 My Personal Portfolio Website
